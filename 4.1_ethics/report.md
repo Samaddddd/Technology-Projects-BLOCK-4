@@ -5,7 +5,7 @@
 ## 0) Group & Roles
 - Group members: `Name A`, `Name B`, `Name C`
 - Roles (first half → second half):  
-  - Research Lead: `Name` → `Name`  
+  - Research Lead: `Name` → `Name` k 
   - Discussion Lead: `Name` → `Name`  
   - Scribe & Synthesiser: `Name` → `Name`
 
